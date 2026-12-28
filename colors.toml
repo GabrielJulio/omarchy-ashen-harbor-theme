@@ -1,0 +1,56 @@
+# Palette adapted from HANCORE’s Harbordark theme.
+# https://github.com/HANCORE-linux/omarchy-harbordark-theme
+#
+# MIT License
+#
+# Copyright (c) 2025 HANCORE
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+mode = "dark"
+
+accent = "#df7955"
+selection = "#553128"
+muted = "#756963"
+
+background = "#1b1b1b"
+dark_background = "#151413"
+darker_background = "#100f0f"
+lighter_background = "#282422"
+
+foreground = "#efebdc"
+dark_foreground = "#9b8e82"
+light_foreground = "#ddd0bb"
+bright_foreground = "#faf4e7"
+
+red = "#e75a50"
+yellow = "#c0af7f"
+orange = "#df7955"
+green = "#9a9e82"
+cyan = "#8fa2a7"
+blue = "#8796a2"
+magenta = "#c18283"
+brown = "#a88167"
+
+bright_red = "#f78675"
+bright_yellow = "#e1ce98"
+bright_green = "#b6ba9e"
+bright_cyan = "#b5c5c8"
+bright_blue = "#aab9c7"
+bright_magenta = "#e5a7a4"
